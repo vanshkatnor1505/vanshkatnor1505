@@ -1,6 +1,8 @@
 👋  Hey visitor!
 
-- 🔭 I’m currently studying B.tech Computer Science (Specialization Data Science) 2nd year
+- 🔭 I’m currently studying B.tech Computer Science (Specialization Data Science) 3rd year
+- MY PORTFILIO = (https://vanshdeepkatnor.vercel.app/)
+
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vanshkatnor1737@gmail.com) 
